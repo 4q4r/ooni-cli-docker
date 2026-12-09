@@ -39,7 +39,7 @@ non-root (UID/GID 1000) · read-only filesystem capable · 7 platforms · automa
 
 ---
 
-## ⚠️ Important Notice
+## 🚨 Important Notice
 
 **OONI Probe is network measurement software. Running it sends traffic from your connection to the sites and services it tests, and — if you enable uploads — publishes the resulting reports to OONI. In some countries and on some networks this activity can be monitored, blocked, or illegal.**
 
@@ -60,7 +60,7 @@ This image turns that decision into a hard gate. `scripts/probe.sh` refuses to s
 
 ---
 
-## 🗺️ Architecture
+## 🧭 Architecture
 
 ```mermaid
 flowchart TB
@@ -272,7 +272,7 @@ On the first run the container generates `/config/config.json`, executes the mea
 
 ---
 
-## ⚙️ Configuration
+## 🔧 Configuration
 
 ### Environment Variables
 
@@ -342,7 +342,7 @@ To run a specific site list, mount a `urls.txt` into `/config`; to inspect the g
 
 ---
 
-## 🛡️ Security Hardening
+## 🔒 Security Hardening
 
 The image and the examples in this README apply the following measures:
 
@@ -364,7 +364,7 @@ The container still needs outbound network access to perform measurements. Isola
 
 ---
 
-## 🛠️ Building from Source
+## 🧱 Building from Source
 
 ```bash
 # Build for current architecture (latest ooniprobe version)
@@ -426,7 +426,7 @@ CI provides the regression signal that matters for this repository: the multi-ar
 
 ---
 
-## 🔧 Troubleshooting
+## 🩹 Troubleshooting
 
 | Symptom | Solution |
 |---|---|
